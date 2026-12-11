@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# ChromaDB
+chroma_db/
+
+# Uploaded files
+uploads/
+
+# IDE
+.vscode/
+
+# Testing
+.pytest_cache/
