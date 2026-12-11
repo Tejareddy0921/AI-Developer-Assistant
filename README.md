@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview
 
-AI Developer Assistant is an AI-powered backend application that helps developers with coding tasks. It provides APIs for code generation, debugging and explaining programming concepts.
+AI Developer Assistant is an AI-powered backend application that helps developers with coding tasks. It provides APIs for code generation, debugging and explaining programming concepts. It uses retrieval-augmented generation (RAG): relevant content is retrieved using embeddings and passed to the language model to ground its answers.
 
 ## ✨ Key Features
 
